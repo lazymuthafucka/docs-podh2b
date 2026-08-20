@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog-sugkai.salamduit.xyz/sitemap.xml
